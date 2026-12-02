@@ -1,0 +1,11 @@
+{
+  "name": "word-bomb-arena",
+  "version": "1.0.0",
+  "description": "워드 봄 아레나 - 6학년 영어 1~12단원 실시간 폭탄 대전 서버",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": { "express": "^5.1.0", "socket.io": "^4.8.1" },
+  "engines": { "node": ">=18" }
+}

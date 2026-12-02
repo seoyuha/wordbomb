@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: word-bomb-arena
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - fromGroup: teacher-password
